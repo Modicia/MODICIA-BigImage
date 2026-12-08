@@ -35,3 +35,11 @@ Most commercial desktop upscalers force heavy subscriptions, rigid cloud workflo
 * **Packages:** https://sourceforge.net/u/modiciaosprojec/profile
 
 © 2026 MODICIA O.S. Development Team. All rights reserved.
+
+<img width="718" height="479" alt="Screenshot 2026-12-08 172015" src="https://github.com/user-attachments/assets/57a80d9a-ae0b-46ca-b935-73a10d066bac" />
+<img width="1442" height="900" alt="Screenshot 2026-12-08 172107" src="https://github.com/user-attachments/assets/aa92ec29-b22c-4252-8b26-eb0d16efb04f" />
+<img width="1442" height="900" alt="Screenshot 2026-12-08 173711" src="https://github.com/user-attachments/assets/b6f0b772-c7f9-4d73-b726-17eb4b320d1f" />
+<img width="1442" height="900" alt="Screenshot 2026-12-08 173744" src="https://github.com/user-attachments/assets/c171bf6f-d27d-4e2a-ac82-0bb47e2addd8" />
+
+
+
