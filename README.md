@@ -1,8 +1,8 @@
 # MODICIA BigImage
 
-**High-performance native AI image upscaler** built with **Qt / PySide6**, designed for photographers, studios, and creators who demand razor-sharp detail, natural textures, and **100% local execution** with zero cloud dependencies.
+**High-performance native AI image upscaler, restoration, and colorization suite** built with **Qt / PySide6**, designed for photographers, studios, and creators who demand razor-sharp detail, natural textures, and **100% local execution** with zero cloud dependencies.
 
-> **Preview & Licensing:** You can test **MODICIA BigImage** with live **split-screen Before/After preview** (zoom, pan, 2x / 4x / 6x scaling, AI models, and GFPGAN face recovery). **Saving and exporting processed images requires a valid license.**
+> **Preview & Licensing:** You can test **MODICIA BigImage** with live **split-screen Before/After preview** (zoom, pan, 2x / 4x / 6x scaling, AI models, GFPGAN face recovery, scratch/damage restoration, and B&W colorization). **Saving and exporting processed images requires a valid license.**
 
 ---
 
@@ -10,10 +10,11 @@
 
 Most commercial desktop upscalers force heavy subscriptions, rigid cloud workflows, or overly smoothed/plastic artifacts that destroy fine micro-detail. **MODICIA BigImage** is engineered to do it better:
 
-* **Superior Detail Without Artificial Plasticity:** Preserves crisp edges, fabric weave, skin pores, and architectural lines at **2x, 4x, and 6x** without over-sharpening halos or waxy smoothing.
-* **Smarter Portrait Restoration:** Dedicated **GFPGAN Face Recovery** with adjustable **Face Strength** brings out natural facial features without turning portraits into generic masks.
-* **True Multi-Backend Native Speed:** Runs locally via **ONNX Runtime**, **Vulkan ncnn**, **PyTorch**, and **CPU** (including `ONNX-CPU`), adapting to your hardware without sending your private images to third-party servers.
-* **Built for Real Production Workflows:** Instant **split-screen comparison**, drag-and-drop & folder batch loading, calibrated presets, and customizable output format/quality—all in a clean, responsive native interface.
+- **Superior Detail Without Artificial Plasticity:** Preserves crisp edges, fabric weave, skin pores, and architectural lines at **2x, 4x, and 6x** without over-sharpening halos or waxy smoothing.
+- **Complete AI Photo Restoration & Colorization:** Clean old scans, detect scratches automatically, paint over missing or torn areas for seamless **LaMa AI reconstruction**, and bring monochrome memories to life with **DDColor ONNX** B&W colorization and adjustable saturation.
+- **Smarter Portrait Restoration:** Dedicated **GFPGAN Face Recovery** with adjustable **Face Strength** brings out natural facial features without turning portraits into generic masks.
+- **True Multi-Backend Native Speed:** Runs locally via **ONNX Runtime**, **Vulkan ncnn**, **PyTorch**, and **CPU** (including `ONNX-CPU`), adapting to your hardware without sending your private images to third-party servers.
+- **Built for Real Production Workflows:** Instant **split-screen comparison**, drag-and-drop & folder batch loading, calibrated presets, and customizable output format/quality—all in a clean, responsive native interface.
 
 ---
 
@@ -25,14 +26,22 @@ Most commercial desktop upscalers force heavy subscriptions, rigid cloud workflo
 4. **Face Recovery:** Toggle *Face Recovery (GFPGAN)* and fine-tune *Face Strength* for portraits.
 5. **Save & Export (Licensed):** Choose a calibrated preset or custom destination, format, and quality to export—**saving requires an active license**.
 
+### Restoration & Color
+
+1. Open the **Restoration & Color** tab.
+2. Enable **Cleaning** and **Scratch Detection** to remove dust, marks, and surface imperfections.
+3. Use the **Mask Brush** to highlight missing or torn areas for **LaMa AI reconstruction**.
+4. Enable **Colorize B&W Photo (DDColor ONNX)** and adjust the **saturation** to taste.
+5. Click **Generate Preview** to inspect the result, or **Export Batch** to process multiple images (**exporting requires a valid license**).
+
 ---
 
 ## Developer & Links
 
-* **Developer:** Marco M. Mariani
-* **Organization:** MODICIA O.S. Development Team
-* **GitHub:** https://github.com/Modicia
-* **Packages:** https://sourceforge.net/u/modiciaosprojec/profile
+- **Developer:** Marco M. Mariani
+- **Organization:** MODICIA O.S. Development Team
+- **GitHub:** https://github.com/Modicia
+- **Packages:** https://sourceforge.net/u/modiciaosprojec/profile
 
 © 2026 MODICIA O.S. Development Team. All rights reserved.
 
